@@ -1,0 +1,109 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(90deg, #000, #444);
+    color: white;
+    padding: 60px 0;
+}
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* CONTACT */
+.contact-section {
+    padding: 80px 0;
+}
+.contact-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+/* CTA */
+.cta {
+    background: linear-gradient(90deg, #000, #444);
+    color: white;
+    padding: 60px 0;
+}
+
+/* FOOTER */
+.footer {
+    background: #222;
+    color: #ccc;
+    padding: 60px 0;
+}
+.footer h6 {
+    color: white;
+    margin-bottom: 15px;
+}
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+}
+.footer a:hover {
+    color: white;
+}
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+.para{
+    text-align: justify;
+    font-size: 14px;
+}
+
+.para-1{
+    font-size: 12px;
+}
+
+
+.para-2{
+    font-size: 12.5px;
+    margin-top: 5px;
+}
+
+.button-now{
+    background-color: #8a8888;
+    color: rgb(253, 253, 253);
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+
+
+}
+
+.view-now{
+    background-color: #8a8888;
+    color: rgb(253, 253, 253);
+    padding: 4px;
+    border-radius: 4px;
+    font-size: 12px;
+
+
+}
+
+.icon-size{
+    font-size: 12px;
+}
